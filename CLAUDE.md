@@ -233,4 +233,3 @@ Task(
 - 项目详细介绍: `.your-project-name/README.md`
 - 变更日志: `.claude/CHANGELOG.md`
 
-**文档版本：** v5.0 | **最后更新：** 2026-01-08

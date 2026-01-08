@@ -188,6 +188,3 @@ Grep(pattern="class.*Manager", path="src/")
 3. **优先使用记忆** - 减少重复读取，节省 token
 4. **不要包含 change-recorder** - 变更记录由 main conversation 统一调用
 
----
-
-**文档版本**: v3.0 | **最后更新**: 2026-01-08
