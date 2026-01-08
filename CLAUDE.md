@@ -58,6 +58,15 @@ main conversation 维护两层记忆，调用 subagent 时注入：
 
 任务完成后:
   - 更新 Layer 2：调用 context-manager (操作: update-session)
+
+重大架构调整时 (⚠️ 主动触发):
+  - 当任务涉及以下情况时，需要同时更新 Layer 1：
+    - 新增/删除核心模块
+    - 技术栈变更（如更换框架、新增主要依赖）
+    - 目录结构重构
+    - 关键文件路径变更
+  - 调用 agent-organizer (特殊模式: update-project-memory)
+  - 保存新的 Layer 1：调用 context-manager (操作: save, 数据键: project-memory)
 ```
 
 ### 初始化项目记忆的调用示例
@@ -199,11 +208,7 @@ Task(
 ### RULE-001: Bash 命令规范
 **禁止** `cd` 改变目录 | **必须** `(cd dir && cmd)` 或绝对路径
 
-### RULE-002: 代码搜索规范
-**必须** ChunkHound MCP 工具 | **禁止** `grep`/`find` 命令行
-> agent-organizer 可使用 Grep 工具
-
-### RULE-003: 变更记录
+### RULE-002: 变更记录
 **触发** 用户需求完成后（非子任务完成）| **输出** `.claude/CHANGELOG.md`
 
 ---

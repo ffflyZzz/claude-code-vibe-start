@@ -89,6 +89,26 @@ Grep(pattern="class.*Manager", path="src/")
   }
 ```
 
+#### 特殊任务: update-project-memory
+
+> 当 prompt 包含 `特殊任务: update-project-memory` 时，更新项目记忆
+
+```yaml
+触发场景:
+  - 新增/删除核心模块
+  - 技术栈变更（如更换框架、新增主要依赖）
+  - 目录结构重构
+  - 关键文件路径变更
+
+工作内容:
+  1. 读取现有 Layer 1 记忆
+  2. 对比当前项目状态，识别变更
+  3. 更新受影响的字段（保留未变更的部分）
+  4. 返回更新后的项目记忆 JSON
+
+输出格式: 与 init-project-memory 相同
+```
+
 #### 常规任务类型
 
 **Research 任务**：用户想了解/探索，询问性
