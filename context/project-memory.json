@@ -1,0 +1,27 @@
+{
+    "project_id": "your-project-name",
+    "last_updated": "2026-01-08T12:00:00Z",
+    "tech_stack": {
+        "language": "TypeScript / Python / etc.",
+        "framework": "React / Vue / FastAPI / etc.",
+        "build_tool": "Vite / Webpack / etc.",
+        "test_framework": "Jest / Pytest / etc."
+    },
+    "directory_structure": {
+        "src/": "源代码目录",
+        "tests/": "测试目录",
+        "docs/": "文档目录"
+    },
+    "key_modules": {
+        "core": {
+            "description": "核心业务逻辑",
+            "core_files": [
+                "src/core/main.ts"
+            ]
+        }
+    },
+    "patterns": [
+        "使用 MVC 架构",
+        "遵循 RESTful API 设计"
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "session_date": "2026-01-08",
+    "completed_tasks": [
+        {
+            "id": "task-001",
+            "time": "10:30",
+            "type": "feat",
+            "description": "示例任务描述",
+            "files_modified": [
+                "src/example.ts"
+            ],
+            "subtasks": [
+                {
+                    "name": "子任务1",
+                    "status": "done"
+                },
+                {
+                    "name": "子任务2",
+                    "status": "done"
+                }
+            ],
+            "key_decisions": [
+                "关键决策1",
+                "关键决策2"
+            ],
+            "outcome": "任务完成结果描述"
+        }
+    ]
+}
